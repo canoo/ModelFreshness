@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_date": "2026-11-11",
-  "updated_at": "2026-11-25",
+  "updated_at": "2026-12-10",
   "bands": {
     "fresh": {
       "max_days": 14,
@@ -182,6 +182,12 @@
     {
       "company": "Meta",
       "models": [
+        {
+          "name": "Muse Ember 1.1",
+          "release": "2026-12-08",
+          "source": "models.dev",
+          "models_dev_id": "muse-ember-1.1"
+        },
         {
           "name": "Muse Ember",
           "release": "2026-11-09",
