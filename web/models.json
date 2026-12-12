@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_date": "2026-11-11",
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-12",
   "bands": {
     "fresh": {
       "max_days": 14,
@@ -59,6 +59,12 @@
     {
       "company": "OpenAI",
       "models": [
+        {
+          "name": "GPT-6.3 Astra",
+          "release": "2026-12-11",
+          "source": "models.dev",
+          "models_dev_id": "gpt-6.3-astra"
+        },
         {
           "name": "GPT-6.2 Sol Healthcare",
           "release": "2026-11-24",
