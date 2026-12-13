@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_date": "2026-11-11",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "bands": {
     "fresh": {
       "max_days": 14,
@@ -59,6 +59,18 @@
     {
       "company": "OpenAI",
       "models": [
+        {
+          "name": "GPT-6.1 Terra Healthcare",
+          "release": "2026-12-11",
+          "source": "models.dev",
+          "models_dev_id": "gpt-6.1-terra-healthcare"
+        },
+        {
+          "name": "GPT-6 Luna Healthcare",
+          "release": "2026-12-11",
+          "source": "models.dev",
+          "models_dev_id": "gpt-6-luna-healthcare"
+        },
         {
           "name": "GPT-6.3 Astra",
           "release": "2026-12-11",
