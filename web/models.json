@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "snapshot_date": "2026-11-11",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-15",
   "bands": {
     "fresh": {
       "max_days": 14,
@@ -255,6 +255,12 @@
     {
       "company": "DeepSeek",
       "models": [
+        {
+          "name": "DeepSeek V4 Flash",
+          "release": "2026-12-14",
+          "source": "models.dev",
+          "models_dev_id": "deepseek-v4-flash"
+        },
         {
           "name": "V4.1 Flash 1017",
           "release": "2026-10-17",
